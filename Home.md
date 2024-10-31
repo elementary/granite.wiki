@@ -1,7 +1,7 @@
 Welcome to the granite wiki!
 
 # Class Checklist
-✅ One class per file
+✅ One public class per file
 
 ✅ All public API is documented
 
