@@ -38,7 +38,7 @@ Focus states should use `:focus-visible` when possible instead of `:focus` to av
 
 ## Hover
 
-Never hide widgets behind hover states. It is not available on touch for example
+Never hide widgets or important information behind hover states. It is not available on touch for example
 
 ## Backdrop
 
