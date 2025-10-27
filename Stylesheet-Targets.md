@@ -20,7 +20,11 @@ Interactive widgets must respond to activation
 
 Clicked widgets like buttons and list items should press in and spring back up along the Z axis
 
+https://github.com/user-attachments/assets/cb63d1f3-0eaf-4bf3-8612-2b6e87db5403
+
 Dragged widgets like slider handles should lift off the surface and be dropped back onto it
+
+https://github.com/user-attachments/assets/6eb185b3-e883-492e-937e-18ab285ccf9c
 
 ## Checked
 
