@@ -36,6 +36,10 @@ Focus should be indicated by a ring using the system accent color
 
 Focus states should use `:focus-visible` when possible instead of `:focus` to avoid erroneous keyboard navigation indicators
 
+## Hover
+
+Never hide widgets behind hover states. It is not available on touch for example
+
 ## Backdrop
 
 Nuetral color, remove accent colors
