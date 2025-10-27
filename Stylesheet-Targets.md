@@ -40,6 +40,8 @@ Focus states should use `:focus-visible` when possible instead of `:focus` to av
 
 Never hide widgets or important information behind hover states. It is not available on touch for example
 
+Flat interactive widgets, like menu items or image buttons, should have a filled background shape on hover if they don't have one in their normal state
+
 ## Backdrop
 
 Nuetral color, remove accent colors
