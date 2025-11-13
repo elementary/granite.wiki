@@ -1,4 +1,5 @@
-The following is a summary of the design targets and goals for Granite. When adding new styles, they should meet these goals to form a cohesive and predictable whole.
+The following is a summary of the design targets and goals for Granite. 
+When adding new styles, they should meet these goals to form a cohesive and predictable whole.
 
 - Form reflects function: Widgets that behave similarly should look similar, while widgets that behave differently should look different.
 - If something can be done in stock Gtk.CSS, it should be. SCSS should be used only where necessary.
@@ -16,12 +17,18 @@ In the dark style, widgets should follow this same light-to-dark progression and
 For example, interactive widgets like buttons and entries should be the lightest, while containers like sidebars should be some of the darkest widgets.
 Additionally, `backdrop` and `disabled` states should be considered "further away" in the interaction hierarchy, and should thus be on the darker end of the scale.
 
+# Color
+
+Colors should all be derived from one of the colors in the [elementary brand palette](https://elementary.io/brand), pure white, or pure black.
+Any other necessary shades or highlights should be achieved using `color` functions, and overlaying translucent black or white elements.
+
 # Padding, Margins, and Border Radii
 
 Granite uses a base grid unit of 2px.
 To align visually with this grid, some widgets with borders will be "off-by-one".
 
-Where reasonable, border radii should increase as they nest. For instance, button radii are 4px so they nest neatly into 8px radii windows, popovers, and OSDs. To facilitate this, `$window_radius` has been defined as a variable, and all other radii should be derived from it (e.g. `$button_radius = $window_radius / 2`).
+Where reasonable, border radii should increase as they nest. For instance, button radii are 4px so they nest neatly into 8px radii windows, popovers, and OSDs.
+To facilitate this, `$window_radius` has been defined as a variable, and all other radii should be derived from it (e.g. `$button_radius = $window_radius / 2`).
 
 # States & Pseudo Classes
 
@@ -41,7 +48,8 @@ https://github.com/user-attachments/assets/6eb185b3-e883-492e-937e-18ab285ccf9c
 
 ## Checked
 
-Widgets representing a binary on/off state should use the user's accent color when they "on" and have the `:checked` pseudo-class. The exception to this are non-flat `ToggleButtons`, which are considered as regular buttons and thus don't have a checked state.
+Widgets representing a binary on/off state should use the user's accent color when they "on" and have the `:checked` pseudo-class.
+The exception to this are non-flat `ToggleButtons`, which are considered as regular buttons and thus don't have a checked state.
 
 ## Focus
 
