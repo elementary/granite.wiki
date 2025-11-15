@@ -19,7 +19,7 @@ Additionally, `backdrop` and `disabled` states should be considered "further awa
 
 # Color
 
-Colors should all be derived from one of the colors in the [elementary brand palette](https://elementary.io/brand), pure white, or pure black.
+Colors should all be derived from one of the colors in the Granite palette &mdash; an extended version of the [elementary brand palette](https://elementary.io/brand), pure white, or pure black.
 Any other necessary shades or highlights should be achieved using `color` functions, and overlaying translucent black or white elements.
 
 # Padding, Margins, and Border Radii
