@@ -22,6 +22,10 @@ Additionally, `backdrop` and `disabled` states should be considered "further awa
 Colors should all be derived from one of the colors in the Granite palette &mdash; an extended version of the [elementary brand palette](https://elementary.io/brand), pure white, or pure black.
 Any other necessary shades or highlights should be achieved using `color` functions, and overlaying translucent black or white elements.
 
+# (Proposal) Blur & Transparency
+
+Blur and transparency should be used primarily to communicate that an element is "transient", or overlays another element. Good examples of elements that display these traits are system notifications, OSDs, and @mdash; under default settings @mdash; the system dock.
+
 # Padding, Margins, and Border Radii
 
 Granite uses a base grid unit of 2px.
